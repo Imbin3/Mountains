@@ -1,0 +1,54 @@
+.catalog{
+    display: flex;
+    
+    &__img{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    &__img img{
+        width: 545px;
+    }
+    
+    &__info{
+        margin-right: 20px;
+        max-width: 545px;
+        max-height: 375px;
+    }
+
+    &__title{
+        font-size: 40px;
+        margin-bottom: 20px;
+        position: relative;
+
+        &::after{
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: 188px;
+            width: 168px;
+            height: 2px;
+            background-color: currentColor;
+            }
+    }
+
+    &__btn{
+        max-width: 263px;
+        transition: .3s all ease;
+        margin-top: 20px;
+
+        &-link{
+            font-size: 24px;
+            padding: 16px 105px;
+            border: var(--border);
+            color: inherit;
+            transition: .3s all ease;
+        }
+
+        &:hover{
+            background-color: var(--color-primary);
+            color: #fff;
+        }
+    }
+}

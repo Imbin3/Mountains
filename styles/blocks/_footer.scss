@@ -1,0 +1,48 @@
+.footer{
+    border-top: var(--border);
+    padding: 40px 0;
+
+    &__nav{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        
+        &-title{
+            margin-bottom: 20px;
+        }
+
+        &-item{
+            font-size: 16px;
+            max-width: 269px;
+        }
+
+        &-list{
+
+            &--dotted li{
+                list-style-type: none;
+                margin-left: -20px;
+            }
+
+            &--dotted li:not(:first-child){
+                list-style-type: square;
+                margin: 0;
+            }
+
+            &--dotted li:not(:first-child),&--dotted li:not(:last-child){
+                margin-bottom: 20px;
+            }
+
+            &--dotted:nth-child(2){
+                margin: 0;
+            }
+        }
+
+        &-soc1als{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 168px;
+        }
+    }
+
+}

@@ -1,0 +1,57 @@
+.header{
+    border-bottom: var(--border);  //при изменении размера экрана появляются рамки справ и слева, по макету там общий, но так как по мне лучше, т.к ширина ограничена 1440пикс
+    padding: 11px 0 10px;
+
+    &__inner{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__nav{
+            max-width: 378px;
+            width: 100%;
+
+        &-list{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        &-link{
+            position: relative;
+            display: inline-flex;
+            height: 40px;
+            align-items: center;
+            transition: .3s all ease;
+
+            &:hover::after{
+                    width: 100%;
+            }
+
+            &::after{
+                content: '';
+                position: absolute;
+                top: 80%;
+                left: 50%;
+                translate: -50%;
+                width: 0;
+                height: 2px;
+                background-color: currentColor;
+                transition-duration: inherit;
+            }
+        }
+    }
+
+    &__lang-btn{
+        @include reset-button;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 30px;
+        height: 30px;
+        padding: 4px;
+        border: var(--border);
+    }
+}

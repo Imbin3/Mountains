@@ -1,0 +1,36 @@
+.about{
+    background-image: url(../../images/mountains.png);
+    background-repeat: no-repeat;    
+    background-position: center;
+    min-height: 666px;
+    padding-bottom: 66px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    margin-bottom: 80px;
+
+    &__title{
+        font-size: 80px;
+        margin-bottom: 25px;
+    }
+
+    &__btn{
+        max-width: 263px;
+        margin: 0 auto 0;
+        transition: .3s all ease;
+
+        &-link{
+            font-size: 24px;
+            padding: 16px 105px;
+            border: var(--border);
+            color: inherit;
+            transition: .3s all ease;
+        }
+
+        &:hover{
+            background-color: var(--color-primary);
+            color: #fff;
+        }
+    }
+
+}

@@ -1,0 +1,36 @@
+.about-us{
+    display: flex;
+    margin-bottom: 85px;
+    
+    &__img{
+        margin-right: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    &__img img{
+        width: 639px;
+    }
+
+    &__info{
+        max-width: 451px;
+        max-height: 387px;
+    }
+
+    &__title{
+        font-size: 40px;
+        margin-bottom: 20px;
+        position: relative;
+
+        &::after{
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: 94px;
+            width: 168px;
+            height: 2px;
+            background-color: currentColor;
+            }
+    }
+}
